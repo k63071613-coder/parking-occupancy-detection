@@ -1,0 +1,10 @@
+data/
+LABELS/
+PATCHES/
+venv/
+*.pth
+history.json
+report.xlsx
+training.log
+__pycache__/
+*.pyc
